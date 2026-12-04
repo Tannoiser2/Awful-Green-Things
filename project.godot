@@ -31,3 +31,7 @@ pointing/emulate_mouse_from_touch=true
 textures/canvas_textures/default_texture_filter=1
 renderer/rendering_method="gl_compatibility"
 renderer/rendering_method.mobile="gl_compatibility"
+
+[autoload]
+
+ToccoTesto="*res://scripts/tocco_testo.gd"
